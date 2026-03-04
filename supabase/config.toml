@@ -1,0 +1,22 @@
+project_id = "ijiwisperioqzvkjcebc"
+
+[functions.ai-recommendations]
+verify_jwt = false
+
+[functions.analyze-cv]
+verify_jwt = false
+
+[functions.send-enrollment-email]
+verify_jwt = false
+
+[functions.send-scheduled-reports]
+verify_jwt = false
+
+[functions.send-test-report]
+verify_jwt = false
+
+[functions.send-evaluation-email]
+verify_jwt = false
+
+[functions.career-ai-consultation]
+verify_jwt = false
